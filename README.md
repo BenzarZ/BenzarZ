@@ -1,16 +1,21 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/banner.svg" alt="Benzar. A pink-haired girl with one white and one black lop bunny ear and a golden wind-up key" width="100%">
+</p>
 
-<!--
-**BenzarZ/BenzarZ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2 align="center">Hi, I'm Benzar</h2>
 
-Here are some ideas to get you started:
+<p align="center">
+  I'm making an anime-style game, one small step at a time.<br>
+  你好，我是 Benzar，正在一点一点制作一款二次元风格的游戏。
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎀 Now making
+
+An anime-style game, starting with the smallest version that's fun to play.
+
+### 🗝️ Roadmap
+
+- [x] Mascot
+- [ ] First playable version
+- [ ] Levels, art and sound
+- [ ] Public release
